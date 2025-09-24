@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { FootballersService } from '../footballers/footballers.service';
 import { CommonModule } from '@angular/common';
+import { Footballer } from '../footballers/footballers.model';
 
 @Component({
   selector: 'app-content',

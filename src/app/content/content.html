@@ -1,4 +1,5 @@
 <div>
-  <p *ngIf="footballersService.selectedFootballer() as player">Footballer sélectionné : {{ player.name }} - {{
-    player.club }} ({{ player.continent }})</p>
+  @if(footballersService.selectedFootballer(); as player) {
+  <p>Footballer sélectionné : {{ player.name }} - {{ player.club }} ({{ player.continent }})</p>
+  }
 </div>
