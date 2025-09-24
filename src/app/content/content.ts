@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { FootballersService } from '../footballers/footballers.service';
 import { CommonModule } from '@angular/common';
 
