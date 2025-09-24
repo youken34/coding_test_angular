@@ -1,0 +1,8 @@
+<div *ngFor="let continent of continents">
+  <h3>Continent: {{ continent }}</h3>
+  <ul>
+    <li *ngFor="let player of footballersByContinent()[continent]">
+      Joueur: {{ player.name }} ({{ player.club }})
+    </li>
+  </ul>
+</div>

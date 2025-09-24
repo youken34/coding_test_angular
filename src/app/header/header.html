@@ -1,0 +1,12 @@
+<main>
+  <div id="headerTop"></div>
+  <div id="footballersList">
+    @for (player of footballers(); track player.name) {
+    <div>
+      <button (click)="footballersService.selectFootballer(player)">
+        {{ player.name }} - {{ player.club }} ({{ player.continent }})
+      </button>
+    </div>
+    }
+  </div>
+</main>
